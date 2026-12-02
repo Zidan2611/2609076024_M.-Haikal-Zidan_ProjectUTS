@@ -1,2 +1,5 @@
-# 2609076024_M.-Haikal-Zidan_ProjectUTS
-Tugas UTS
+Hukum Ohm merupakan salah satu konsep dasar dalam bidang Teknik Elektro yang menjelaskan hubungan antara tegangan, arus listrik, dan hambatan dalam suatu rangkaian. Hubungan ketiga besaran tersebut dinyatakan melalui rumus V = I × R, dengan V sebagai tegangan, I sebagai arus, dan R sebagai hambatan. Pemahaman mengenai Hukum Ohm sangat penting karena menjadi dasar dalam mempelajari perhitungan dan analisis rangkaian listrik. Namun, perhitungan secara manual membutuhkan ketelitian dan berpotensi menimbulkan kesalahan dalam memasukkan angka maupun melakukan operasi matematika. Oleh karena itu, diperlukan suatu cara yang dapat membantu proses perhitungan menjadi lebih mudah dan cepat.
+
+Berdasarkan hal tersebut, dibuatlah program Analisis Hukum Ohm Berbasis Menu Menggunakan Bahasa Java sebagai penerapan materi Algoritma Pemrograman. Program ini dirancang untuk menghitung tegangan, arus, dan hambatan serta mengelompokkan nilai arus menjadi rendah, sedang, dan tinggi berdasarkan batas yang telah ditentukan. Dalam pembuatannya, program menerapkan konsep input dan output, operator aritmatika, percabangan, perulangan, serta validasi input. Dengan adanya program ini, diharapkan proses perhitungan besaran listrik menjadi lebih praktis sekaligus meningkatkan pemahaman mengenai penerapan algoritma dan pemrograman dalam bidang Teknik Elektro.
+
+<img width="1291" height="1008" alt="flowchart_analisis_hukum_ohm drawio" src="https://github.com/user-attachments/assets/2c676801-9f90-4277-8132-79f6f38c5ef9" />
