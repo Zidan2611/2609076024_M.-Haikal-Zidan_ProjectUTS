@@ -7,6 +7,7 @@ Berdasarkan hal tersebut, dibuatlah program Analisis Hukum Ohm Berbasis Menu Men
 1. Mulai
 2. Inisialisasi variabel dan Scanner untuk menerima input pengguna.
 3. Tampilkan menu utama:
+   
   •	Menghitung tegangan.
   •	Menghitung arus.
   •	Menghitung hambatan.
